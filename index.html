@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <title>Yucca Health | Medical Weight Management & Metabolic Support</title>
+    <meta name="title" content="Yucca Health | Medical Weight Management & Metabolic Support">
+    <meta name="description"
+        content="Personalized, doctor-guided weight management journey. Connect with board-certified physicians for metabolic health support and tailored clinical care. Sustainable wellness starts here.">
+    <meta name="keywords"
+        content="medical weight management, doctor guided metabolic health, personalized wellness program, telehealth weight management, metabolic support care">
+
+    <link rel="canonical" href="https://getyucca.vercel.app/">
+
+    <!-- Structured Data (JSON-LD) for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "MedicalBusiness",
+      "name": "Yucca Health",
+      "alternateName": "Yucca",
+      "url": "https://getyucca.vercel.app/",
+      "logo": "https://getyucca.vercel.app/images/logo.webp",
+      "description": "Doctor-guided metabolic health and sustainable weight management programs overseen by board-certified physicians.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "1444 S. Entertainment Ave, Suite 410",
+        "addressLocality": "Boise",
+        "addressRegion": "ID",
+        "postalCode": "83709",
+        "addressCountry": "US"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "20000"
+      }
+    }
+    </script>
+
+    <!-- OPEN GRAPH / FACEBOOK -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://getyucca.vercel.app/">
+    <meta property="og:title" content="Yucca Health | Doctor-Guided Metabolic Weight Management">
+    <meta property="og:description"
+        content="Board-certified doctors create personalized metabolic health programs for sustainable results. Clinically verified plans tailored to you.">
+    <meta property="og:image" content="https://getyucca.vercel.app/images/yucca-hero.webp">
+    <meta property="og:site_name" content="Yucca Health">
+
+    <!-- TWITTER / X CARD -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Yucca Health | Doctor-Guided Metabolic Weight Management">
+    <meta name="twitter:description"
+        content="Start your weight management journey guided by science. Board-certified physicians and personalized metabolic support programs.">
+    <meta name="twitter:image" content="https://getyucca.vercel.app/images/yucca-hero.webp">
+
+    <!-- TECHNICAL PERFORMANCE & ICONS -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://cdn.tailwindcss.com" crossorigin>
+    <link rel="dns-prefetch" href="https://cdn.tailwindcss.com">
+
+    <script src="https://cdn.tailwindcss.com?plugins=forms,typography"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap"
+        rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet" />
+
+    <script>
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#2C8566",
+                        "primary-dark": "#1e5e48",
+                        secondary: "#FF7A50",
+                        "background-light": "#FFFFFF",
+                        "surface-light": "#F9FAFB",
+                        "text-light": "#1F2937",
+                    },
+                    fontFamily: {
+                        display: ["Playfair Display", "serif"],
+                        body: ["Inter", "sans-serif"],
+                    },
+                    boxShadow: {
+                        'premium': '0 4px 20px -2px rgba(0, 0, 0, 0.05)',
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-10px)' },
+                        }
+                    }
+                },
+            },
+        };
+    </script>
+</head>
+
+<body class="bg-background-light text-text-light font-body antialiased">
+
+    <!-- HEADER WRAPPER (Fixed Scroll) -->
+    <div class="sticky top-0 z-50">
+
+
+        <!-- Navbar -->
+        <nav class="bg-white/90 backdrop-blur-xl border-b border-gray-100 shadow-sm">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-6">
+                <div class="flex justify-center items-center h-16">
+                    <img src="images/logo.webp" alt="Yucca Health Logo" class="h-7 w-auto object-contain">
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- MAIN CONTENT WRAPPER -->
+    <main>
+        <!-- HERO SECTION -->
+        <header class="relative overflow-hidden bg-gradient-to-br from-green-50 to-white py-16 lg:py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+
+                    <!-- Left Side: Content -->
+                    <div class="text-center lg:text-left">
+
+
+                        <h1 class="font-display font-bold text-4xl sm:text-5xl lg:text-6xl leading-tight mb-6">
+                            Medical <span class="text-primary">Metabolic Support</span><br>
+                            Guided By Science
+                        </h1>
+
+                        <p class="text-base text-gray-600 mb-8 max-w-xl mx-auto lg:mx-0">
+                            Doctor-Guided. Convenient. Affordable Care with <span
+                                class="font-bold text-gray-900">board-certified
+                                physicians</span> and <span class="font-bold text-gray-900">personalized metabolic
+                                programs</span>.
+                        </p>
+
+                        <!-- Product Image Mobile -->
+                        <div class="lg:hidden flex justify-center relative mb-10 px-4">
+                            <div class="relative w-full max-w-[390px]">
+                                <img src="images/producthero.webp" alt="Yucca Health Personalized Metabolic Plan"
+                                    class="relative z-10 w-full h-auto drop-shadow-2xl">
+                            </div>
+                        </div>
+
+                        <!-- CTA -->
+                        <a href="#shipping-selection"
+                            class="inline-flex w-full sm:w-auto items-center justify-center bg-black text-white font-bold text-xs py-2 px-6 rounded-full shadow-lg transform transition-all duration-300 hover:scale-105 mb-10">
+                            Join 20,000+ Happy Patients
+                            <span class="material-icons-outlined ml-2 text-sm">arrow_forward</span>
+                        </a>
+
+                        <!-- Trust Rating -->
+                        <div class="flex items-center justify-center lg:justify-start space-x-2 mb-10">
+                            <div class="flex space-x-1">
+                                <!-- Star 1 -->
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                                <!-- Star 2 -->
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                                <!-- Star 3 -->
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                                <!-- Star 4 -->
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                                <!-- Star 5 -->
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <span class="font-extrabold text-[#191919] text-xl tracking-tight">Excellent</span>
+                        </div>
+
+
+                    </div>
+
+                    <!-- Right Side: Product Image (Desktop) -->
+                    <div class="hidden lg:flex justify-center relative">
+                        <div class="relative w-full max-w-2xl">
+                            <div class="absolute inset-0 bg-primary/10 blur-3xl rounded-full transform scale-90"></div>
+                            <img src="images/producthero.webp" alt="Yucca Health Personalized Metabolic Plan"
+                                class="relative z-10 w-full h-auto transform hover:scale-105 transition-transform duration-700 drop-shadow-2xl">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- COUNTRY SELECTION SECTION (Bridge Page) -->
+        <section id="shipping-selection" class="py-20 bg-white border-t border-gray-100 scroll-mt-20">
+            <article class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <!-- SEO Content Section (Hidden from visual but relevant for indexers) -->
+                <div class="sr-only">
+                    <h2>Sustainable Metabolic Health Solutions</h2>
+                    <p>Yucca Health provides doctor-guided programs focused on long-term metabolic stability. Our
+                        network of
+                        healthcare professionals offers personalized care plans tailored to individual health profiles.
+                    </p>
+                </div>
+
+                <!-- Header -->
+                <div class="text-center mb-16">
+                    <p class="text-xs font-bold text-primary uppercase tracking-widest mb-4">Certified Logistics Centers
+                    </p>
+                    <h2
+                        class="font-display font-bold text-3xl sm:text-4xl lg:text-5xl text-gray-900 mb-6 leading-tight">
+                        Select Your Clinical Support<br>Region
+                    </h2>
+                    <p class="text-gray-500 max-w-2xl mx-auto leading-relaxed">
+                        Access to specialized medical oversight is available in the following primary regions. Choose
+                        your
+                        location to begin your clinical evaluation.
+                    </p>
+                </div>
+
+                <!-- Country Cards Grid -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-4xl mx-auto">
+
+                    <!-- USA -->
+                    <a href="https://www.fasttrack36.com/PHPWHDRK/2T3MTGKN/"
+                        class="group bg-white rounded-2xl border-2 border-gray-200 hover:border-primary p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                        <div class="flex justify-center mb-6">
+                            <div
+                                class="w-full max-w-[180px] h-28 rounded-xl overflow-hidden border-2 border-gray-100 group-hover:border-primary/30 transition-all shadow-sm">
+                                <svg class="w-full h-full" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- USA Flag -->
+                                    <rect width="60" height="30" fill="#B22234" />
+                                    <path
+                                        d="M0,3.46h60M0,6.92h60M0,10.38h60M0,13.84h60M0,17.3h60M0,20.76h60M0,24.22h60M0,27.68h60"
+                                        stroke="#fff" stroke-width="2.31" />
+                                    <rect width="24" height="16.15" fill="#3C3B6E" />
+                                    <!-- Simplified stars representation -->
+                                    <g fill="#fff">
+                                        <circle cx="4" cy="3" r="0.8" />
+                                        <circle cx="8" cy="3" r="0.8" />
+                                        <circle cx="12" cy="3" r="0.8" />
+                                        <circle cx="16" cy="3" r="0.8" />
+                                        <circle cx="20" cy="3" r="0.8" />
+                                        <circle cx="6" cy="6" r="0.8" />
+                                        <circle cx="10" cy="6" r="0.8" />
+                                        <circle cx="14" cy="6" r="0.8" />
+                                        <circle cx="18" cy="6" r="0.8" />
+                                        <circle cx="4" cy="9" r="0.8" />
+                                        <circle cx="8" cy="9" r="0.8" />
+                                        <circle cx="12" cy="9" r="0.8" />
+                                        <circle cx="16" cy="9" r="0.8" />
+                                        <circle cx="20" cy="9" r="0.8" />
+                                        <circle cx="6" cy="12" r="0.8" />
+                                        <circle cx="10" cy="12" r="0.8" />
+                                        <circle cx="14" cy="12" r="0.8" />
+                                        <circle cx="18" cy="12" r="0.8" />
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <h3 class="font-bold text-xl text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            UNITED
+                            STATES</h3>
+                        <p class="text-xs text-primary font-bold uppercase tracking-widest">Next Day Dispatch</p>
+
+                        <div
+                            class="mt-6 inline-flex items-center text-sm text-gray-500 group-hover:text-primary transition-colors">
+                            <span class="font-semibold">Continue</span>
+                            <span
+                                class="material-icons-outlined ml-1 text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </a>
+
+                    <!-- CANADA -->
+                    <a href="https://www.fasttrack36.com/PHPWHDRK/2T3MTGKN/"
+                        class="group bg-white rounded-2xl border-2 border-gray-200 hover:border-primary p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                        <div class="flex justify-center mb-6">
+                            <div
+                                class="w-full max-w-[180px] h-28 rounded-xl overflow-hidden border-2 border-gray-100 group-hover:border-primary/30 transition-all shadow-sm">
+                                <svg class="w-full h-full" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Canada Flag -->
+                                    <rect width="60" height="30" fill="#fff" />
+                                    <rect width="15" height="30" fill="#FF0000" />
+                                    <rect x="45" width="15" height="30" fill="#FF0000" />
+                                    <!-- Simplified maple leaf -->
+                                    <path
+                                        d="M30,8 L32,12 L36,11 L34,15 L38,17 L34,18 L35,22 L30,19 L25,22 L26,18 L22,17 L26,15 L24,11 L28,12 Z"
+                                        fill="#FF0000" />
+                                </svg>
+                            </div>
+                        </div>
+
+                        <h3 class="font-bold text-xl text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            CANADA
+                        </h3>
+                        <p class="text-xs text-primary font-bold uppercase tracking-widest">Regional Hub</p>
+
+                        <div
+                            class="mt-6 inline-flex items-center text-sm text-gray-500 group-hover:text-primary transition-colors">
+                            <span class="font-semibold">Continue</span>
+                            <span
+                                class="material-icons-outlined ml-1 text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </a>
+
+                    <!-- AUSTRALIA -->
+                    <a href="https://www.fasttrack36.com/PHPWHDRK/2T3MTGKN/"
+                        class="group bg-white rounded-2xl border-2 border-gray-200 hover:border-primary p-8 text-center transition-all duration-300 hover:-translate-y-2 hover:shadow-2xl">
+                        <div class="flex justify-center mb-6">
+                            <div
+                                class="w-full max-w-[180px] h-28 rounded-xl overflow-hidden border-2 border-gray-100 group-hover:border-primary/30 transition-all shadow-sm">
+                                <svg class="w-full h-full" viewBox="0 0 60 30" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Australia Flag -->
+                                    <rect width="60" height="30" fill="#00008B" />
+                                    <!-- Union Jack (simplified) -->
+                                    <rect width="24" height="15" fill="#00008B" />
+                                    <path d="M0,0 L24,15 M24,0 L0,15" stroke="#fff" stroke-width="3" />
+                                    <path d="M0,0 L24,15 M24,0 L0,15" stroke="#C8102E" stroke-width="1.5" />
+                                    <path d="M12,0 v15 M0,7.5 h24" stroke="#fff" stroke-width="5" />
+                                    <path d="M12,0 v15 M0,7.5 h24" stroke="#C8102E" stroke-width="3" />
+                                    <!-- Stars (simplified) -->
+                                    <g fill="#fff">
+                                        <circle cx="48" cy="8" r="1.5" />
+                                        <circle cx="42" cy="18" r="1" />
+                                        <circle cx="52" cy="22" r="1" />
+                                        <circle cx="38" cy="25" r="1" />
+                                    </g>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <h3 class="font-bold text-xl text-gray-900 mb-2 group-hover:text-primary transition-colors">
+                            AUSTRALIA</h3>
+                        <p class="text-xs text-primary font-bold uppercase tracking-widest">Express Delivery</p>
+
+                        <div
+                            class="mt-6 inline-flex items-center text-sm text-gray-500 group-hover:text-primary transition-colors">
+                            <span class="font-semibold">Continue</span>
+                            <span
+                                class="material-icons-outlined ml-1 text-lg group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </div>
+                    </a>
+
+                </div>
+
+                <!-- Trust Footer -->
+                <div class="mt-12 text-center">
+                    <p class="text-xs text-gray-400 italic">All regions ship from FDA-registered 503B compounding
+                        pharmacies
+                        with full medical oversight.</p>
+                </div>
+
+                </div>
+        </section>
+
+        <!-- Trust Logos -->
+        <section class="py-8 bg-surface-light border-t border-gray-100">
+            <div class="max-w-7xl mx-auto px-4 text-center">
+                <p class="text-xs font-bold text-gray-500 uppercase tracking-widest mb-6">Our patients results are
+                    proudly
+                    featured in</p>
+                <div class="flex flex-wrap justify-center items-center gap-8 opacity-40 grayscale">
+                    <span class="font-serif italic font-bold text-xl">Variety</span>
+                    <span class="font-serif font-bold text-xl">PUREWOW</span>
+                    <span class="font-bold text-xl">US Weekly</span>
+                    <span class="font-sans font-bold text-lg">Woman'sWorld</span>
+                    <span class="font-sans font-bold text-lg">Bustle</span>
+                </div>
+                </article>
+        </section>
+
+
+
+        <!-- SOCIAL PROOF SECTION -->
+        <section class="py-24 bg-gradient-to-b from-white to-green-50/30">
+            <article class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center mb-20">
+                    <h2 class="font-display font-bold text-4xl md:text-5xl mb-8">
+                        Why Patients Choose Our <br class="hidden md:block"><span class="text-primary">Medical
+                            Oversight</span>
+                    </h2>
+
+                    <div class="flex flex-col items-center justify-center space-y-4">
+                        <!-- Trustpilot Stars Wrapper (Congruent SVG) -->
+                        <div class="flex items-center gap-2">
+                            <div class="flex space-x-1">
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                                <div class="w-6 h-6 bg-[#00b67a] flex items-center justify-center rounded-sm">
+                                    <svg width="14" height="14" viewBox="0 0 14 14" fill="none"
+                                        xmlns="http://www.w3.org/2000/svg">
+                                        <path
+                                            d="M7 0L8.571 5.093H13.659L9.544 8.242L11.115 13.335L7 10.186L2.885 13.335L4.456 8.242L0.341 5.093H5.429L7 0Z"
+                                            fill="white" />
+                                    </svg>
+                                </div>
+                            </div>
+                            <span class="font-extrabold text-[#191919] text-xl tracking-tight">Excellent</span>
+                        </div>
+
+                        <div class="flex items-center gap-3">
+                            <span class="text-3xl font-extrabold text-gray-900">4.9 / 5.0</span>
+                            <div
+                                class="flex items-center gap-1.5 px-3 py-1 bg-green-50 rounded-full border border-green-100">
+                                <span class="material-icons-outlined text-[#00b67a] text-xs">verified_user</span>
+                                <span class="text-[9px] font-bold uppercase tracking-widest text-primary">Trustpilot
+                                    Verified</span>
+                            </div>
+                        </div>
+                        <p class="text-gray-400 font-medium text-xs tracking-wide">Based on 20,000+ patient success
+                            stories
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Testimonials Grid with Navigation Hints -->
+                <div class="relative group/slider">
+                    <div
+                        class="flex md:grid md:grid-cols-2 lg:grid-cols-3 gap-8 overflow-x-auto pb-12 snap-x px-4 -mx-4 hide-scrollbar">
+
+                        <!-- Testimonial 1 -->
+                        <div
+                            class="group bg-white rounded-3xl p-10 border border-gray-100 shadow-premium hover:shadow-2xl hover:border-primary/10 transition-all duration-500 min-w-[88%] sm:min-w-[450px] md:min-w-0 snap-center relative">
+                            <div
+                                class="absolute top-8 right-10 text-primary/5 group-hover:text-primary/10 transition-colors">
+                                <span class="material-icons-outlined text-7xl">format_quote</span>
+                            </div>
+
+                            <p class="text-gray-600 leading-relaxed mb-8 italic relative z-10 text-lg">
+                                "The medical team at Yucca helped me understand my <span
+                                    class="font-bold text-gray-900 underline decoration-primary/20">metabolic
+                                    health</span>
+                                for the first time. My doctor
+                                customized a plan that actually fits my lifestyle, and I finally feel <span
+                                    class="font-bold text-gray-900">in control</span>."
+                            </p>
+
+                            <div class="flex items-center gap-4 border-t border-gray-100 pt-6">
+                                <img src="images/testimonial_sarah.webp"
+                                    alt="Sarah M. - Yucca Health Weight Loss Success"
+                                    class="w-14 h-14 rounded-full border-2 border-primary/20 group-hover:border-primary object-cover transition-colors">
+                                <div>
+                                    <h4 class="font-bold text-gray-900 tracking-tight">Sarah M., 46</h4>
+                                    <p class="text-[10px] text-primary font-extrabold uppercase tracking-widest">
+                                        Verified
+                                        Patient</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 2 -->
+                        <div
+                            class="group bg-white rounded-3xl p-10 border border-gray-100 shadow-premium hover:shadow-xl transition-all min-w-[88%] sm:min-w-[450px] md:min-w-0 snap-center relative">
+                            <div
+                                class="absolute top-8 right-10 text-primary/5 group-hover:text-primary/10 transition-colors">
+                                <span class="material-icons-outlined text-7xl">format_quote</span>
+                            </div>
+
+                            <p class="text-gray-600 leading-relaxed mb-8 italic relative z-10">
+                                "After years of struggling alone, having a <span
+                                    class="font-bold text-gray-900">board-certified physician</span> guide me through
+                                this
+                                process made all the difference. The support is real, and the program is <span
+                                    class="font-bold text-gray-900">sustainable</span>."
+                            </p>
+
+                            <div class="flex items-center gap-4 border-t border-gray-100 pt-6">
+                                <img src="images/testimonial_michael.webp"
+                                    alt="Michael R. - Yucca Health Program Review"
+                                    class="w-14 h-14 rounded-full border-2 border-primary object-cover">
+                                <div>
+                                    <h4 class="font-bold text-gray-900">Michael R., 44</h4>
+                                    <p class="text-xs text-primary font-bold uppercase tracking-wider">Verified Patient
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Testimonial 3 -->
+                        <div
+                            class="group bg-white rounded-3xl p-10 border border-gray-100 shadow-premium hover:shadow-xl transition-all min-w-[88%] sm:min-w-[450px] md:min-w-0 snap-center relative">
+                            <div
+                                class="absolute top-8 right-10 text-primary/5 group-hover:text-primary/10 transition-colors">
+                                <span class="material-icons-outlined text-7xl">format_quote</span>
+                            </div>
+
+                            <p class="text-gray-600 leading-relaxed mb-8 italic relative z-10">
+                                "I love how accessible my doctor is. No waiting rooms, no judgment—just <span
+                                    class="font-bold text-gray-900">real medical guidance</span> tailored to me. I feel
+                                healthier and more <span class="font-bold text-gray-900">confident</span> than I have in
+                                years."
+                            </p>
+
+                            <div class="flex items-center gap-4 border-t border-gray-100 pt-6">
+                                <img src="images/testimonial_jennifer.webp"
+                                    alt="Jennifer L. - Yucca Health Telehealth Experience"
+                                    class="w-14 h-14 rounded-full border-2 border-primary object-cover">
+                                <div>
+                                    <h4 class="font-bold text-gray-900">Jennifer L., 45</h4>
+                                    <p class="text-xs text-primary font-bold uppercase tracking-wider">Verified Patient
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Navigation Dots (Mobile Only) -->
+                    <div class="flex md:hidden justify-center items-center gap-2 mt-2">
+                        <div class="w-2 h-2 rounded-full bg-primary animate-pulse"></div>
+                        <div class="w-1.5 h-1.5 rounded-full bg-gray-300"></div>
+                        <div class="w-1.5 h-1.5 rounded-full bg-gray-300"></div>
+                    </div>
+
+                    <!-- Swipe Hint (Mobile Only) -->
+                    <div class="flex md:hidden justify-center items-center gap-2 mt-4 text-gray-400">
+                        <span class="material-icons-outlined text-sm animate-bounce-x">west</span>
+                        <span class="text-[10px] font-bold uppercase tracking-widest">Swipe to see more</span>
+                        <span class="material-icons-outlined text-sm animate-bounce-x-reverse">east</span>
+                    </div>
+
+                    <!-- Google Ads Compliance Disclaimer -->
+                    <div class="mt-8 text-center">
+                        <p class="text-[10px] text-gray-400 italic max-w-2xl mx-auto">
+                            *Results vary by individual. Weight loss results are based on a combination of treatment and
+                            lifestyle changes such as diet and exercise. Consult with your doctor.
+                        </p>
+                    </div>
+            </article>
+            </div>
+        </section>
+
+        <!-- FAQ SECTION -->
+        <section class="py-24 bg-surface-light">
+            <article class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+
+                <div class="text-center mb-16">
+                    <h2 class="text-3xl md:text-5xl font-bold font-display tracking-tight">Common Questions</h2>
+                    <p class="text-gray-400 font-bold text-xs uppercase tracking-widest mt-4">Everything you need to
+                        know
+                        about Yucca Health</p>
+                </div>
+
+                <div class="space-y-4">
+
+                    <!-- FAQ 1 -->
+                    <details
+                        class="group bg-white rounded-2xl shadow-premium border border-gray-100 overflow-hidden transition-all duration-300">
+                        <summary
+                            class="flex justify-between items-center font-bold cursor-pointer p-7 text-gray-900 hover:text-primary transition-colors">
+                            <h3 class="text-lg pr-4 tracking-tight">What is Yucca Health and what treatments do you
+                                offer?</h3>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center group-open:bg-primary group-open:text-white transition-all">
+                                <span
+                                    class="material-icons-outlined text-xl group-open:rotate-180 transition-transform">expand_more</span>
+                            </div>
+                        </summary>
+                        <div class="text-gray-600 px-7 pb-8 pt-0 leading-relaxed">
+                            <div class="pt-4 border-t border-gray-50 text-base">
+                                Yucca Health is a <span class="font-bold text-gray-900">telehealth platform</span>
+                                connecting patients with <span class="font-bold text-gray-900">board-certified
+                                    physicians</span> who create personalized weight management programs.
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 2 -->
+                    <details class="group bg-white rounded-2xl shadow-sm border overflow-hidden">
+                        <summary
+                            class="flex justify-between items-center font-bold cursor-pointer p-7 text-gray-900 hover:text-primary">
+                            <h3 class="text-lg pr-4">Who is eligible for treatment?</h3>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center group-open:bg-primary group-open:text-white">
+                                <span
+                                    class="material-icons-outlined text-xl group-open:rotate-180 transition-transform">expand_more</span>
+                            </div>
+                        </summary>
+                        <div class="text-gray-600 px-7 pb-8 pt-0 leading-relaxed">
+                            <div class="pt-4 border-t border-gray-50">
+                                Our physicians evaluate each patient individually. Generally, these medications may be
+                                appropriate for adults with a <span class="font-bold text-gray-900">BMI of 27 or
+                                    higher</span> who also have weight-related health conditions (such as high blood
+                                pressure or type 2 diabetes), or a BMI of 30 or higher. Your personal medical history,
+                                current health status, and treatment goals will be reviewed during your consultation to
+                                determine if this program is right for you.
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 3 -->
+                    <details class="group bg-white rounded-2xl shadow-sm border overflow-hidden">
+                        <summary
+                            class="flex justify-between items-center font-bold cursor-pointer p-7 text-gray-900 hover:text-primary">
+                            <h3 class="text-lg pr-4">How much does treatment cost?</h3>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center group-open:bg-primary group-open:text-white">
+                                <span
+                                    class="material-icons-outlined text-xl group-open:rotate-180 transition-transform">expand_more</span>
+                            </div>
+                        </summary>
+                        <div class="text-gray-600 px-7 pb-8 pt-0 leading-relaxed">
+                            <div class="pt-4 border-t border-gray-50">
+                                Our personalized metabolic support programs start at <span
+                                    class="font-bold text-gray-900">$146/month</span> and include ongoing physician
+                                consultations, treatment (when prescribed), and clinical support. Payment plans are
+                                available through Klarna, Affirm, and Afterpay, and we accept FSA/HSA cards.
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 4 -->
+                    <details class="group bg-white rounded-2xl shadow-sm border overflow-hidden">
+                        <summary
+                            class="flex justify-between items-center font-bold cursor-pointer p-7 text-gray-900 hover:text-primary">
+                            <span class="text-lg pr-4">How long does it take to see results?</span>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center group-open:bg-primary group-open:text-white">
+                                <span
+                                    class="material-icons-outlined text-xl group-open:rotate-180 transition-transform">expand_more</span>
+                            </div>
+                        </summary>
+                        <div class="text-gray-600 px-7 pb-8 pt-0 leading-relaxed">
+                            <div class="pt-4 border-t border-gray-50">
+                                Most patients report feeling a difference in their appetite within the first few weeks.
+                                With
+                                consistent treatment and lifestyle changes, our program is designed to help you achieve
+                                <span class="font-bold text-gray-900">sustained, long-term weight management
+                                    results</span>.
+                                Individual progress varies based on your unique metabolic profile.
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 5 -->
+                    <details class="group bg-white rounded-2xl shadow-sm border overflow-hidden">
+                        <summary
+                            class="flex justify-between items-center font-bold cursor-pointer p-7 text-gray-900 hover:text-primary">
+                            <span class="text-lg pr-4">What clinical treatments do you offer, and how are they
+                                regulated?</span>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center group-open:bg-primary group-open:text-white">
+                                <span
+                                    class="material-icons-outlined text-xl group-open:rotate-180 transition-transform">expand_more</span>
+                            </div>
+                        </summary>
+                        <div class="text-gray-600 px-7 pb-8 pt-0 leading-relaxed">
+                            <div class="pt-4 border-t border-gray-50">
+                                Our physicians prescribe <span class="font-bold text-gray-900">advanced metabolic
+                                    support
+                                    formulations</span> prepared by FDA-registered 503B compounding pharmacies. These
+                                are custom-formulated preparations that are <span
+                                    class="font-bold text-gray-900">prepared
+                                    specifically for you</span>, legally compounded following strict federal and state
+                                regulations. Your doctor will discuss whether this type of treatment is appropriate for
+                                your individual health needs.
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 6 -->
+                    <details class="group bg-white rounded-2xl shadow-sm border overflow-hidden">
+                        <summary
+                            class="flex justify-between items-center font-bold cursor-pointer p-7 text-gray-900 hover:text-primary">
+                            <span class="text-lg pr-4">What are the potential side effects and risks?</span>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center group-open:bg-primary group-open:text-white">
+                                <span
+                                    class="material-icons-outlined text-xl group-open:rotate-180 transition-transform">expand_more</span>
+                            </div>
+                        </summary>
+                        <div class="text-gray-600 px-7 pb-8 pt-0 leading-relaxed">
+                            <div class="pt-4 border-t border-gray-50">
+                                <p class="mb-4">Like all clinical treatments, metabolic weight management programs can
+                                    cause
+                                    side effects. The
+                                    most common include nausea, vomiting, diarrhea, constipation, and abdominal pain,
+                                    especially when starting treatment or increasing dosage. Rare but serious risks may
+                                    include pancreatitis, gallbladder problems, kidney issues, and thyroid tumors
+                                    (including
+                                    cancer).</p>
+
+                                <p class="mb-4">These programs are not suitable for everyone. You should not start if
+                                    you have a personal or family history of medullary thyroid carcinoma or Multiple
+                                    Endocrine Neoplasia syndrome type 2. Your physician will review your full medical
+                                    history and discuss all risks and benefits with you before prescribing.</p>
+
+                                <p>If you experience severe side effects, contact your doctor immediately or seek
+                                    emergency
+                                    care.</p>
+                            </div>
+                        </div>
+                    </details>
+
+                    <!-- FAQ 7 -->
+                    <details class="group bg-white rounded-2xl shadow-sm border overflow-hidden">
+                        <summary
+                            class="flex justify-between items-center font-bold cursor-pointer p-7 text-gray-900 hover:text-primary">
+                            <span class="text-lg pr-4">What if I'm not satisfied with the treatment?</span>
+                            <div
+                                class="w-8 h-8 rounded-full bg-gray-50 flex items-center justify-center group-open:bg-primary group-open:text-white">
+                                <span
+                                    class="material-icons-outlined text-xl group-open:rotate-180 transition-transform">expand_more</span>
+                            </div>
+                        </summary>
+                        <div class="text-gray-600 px-7 pb-8 pt-0 leading-relaxed">
+                            <div class="pt-4 border-t border-gray-50">
+                                We stand behind our treatments. If you're not seeing results or experiencing issues, our
+                                <span class="font-bold text-gray-900">medical team will work with you</span> to adjust
+                                your
+                                plan. We offer flexible cancellation and our care team is available to support you
+                                throughout your journey.
+                            </div>
+                        </div>
+                    </details>
+
+                </div>
+            </article>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-gray-900 pt-20 pb-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col items-center">
+
+                <!-- Logo -->
+                <div class="mb-10 opacity-50">
+                    <img src="images/logo.webp" alt="Yucca Health" class="h-6 w-auto grayscale brightness-200">
+                </div>
+
+                <!-- Compliance Links -->
+                <div class="flex flex-col md:flex-row justify-center items-center gap-y-4 md:gap-y-0 md:gap-x-8 mb-14">
+                    <button onclick="openModal('privacy')"
+                        class="text-xs font-bold text-gray-400 uppercase tracking-widest py-2 md:py-0">
+                        Privacy Policy
+                    </button>
+                    <button onclick="openModal('terms')"
+                        class="text-xs font-bold text-gray-400 uppercase tracking-widest py-2 md:py-0">
+                        Terms of Service
+                    </button>
+                    <button onclick="openModal('contact')"
+                        class="text-xs font-bold text-gray-400 uppercase tracking-widest py-2 md:py-0">
+                        Contact
+                    </button>
+                </div>
+
+                <!-- Legal Block -->
+                <div class="max-w-4xl w-full text-center space-y-10 opacity-40">
+
+                    <!-- Distribution Info -->
+                    <div class="space-y-1">
+                        <p class="text-xs text-gray-400 font-medium">
+                            Yucca Health Distribution | Authorized Logistics & Distribution Partner
+                        </p>
+                        <p class="text-[10px] text-gray-500 uppercase tracking-tighter">
+                            1444 S. Entertainment Ave, Suite 410, Boise, ID 83709, USA
+                        </p>
+                        <p class="text-xs text-gray-400">
+                            Customer Support: <span class="font-bold text-gray-300">support@yuccahealth.com</span> |
+                            1-800-YUCCA-HEALTH
+                        </p>
+                    </div>
+
+                    <!-- Medical Disclaimer -->
+                    <div class="space-y-3">
+                        <p class="text-xs font-black text-gray-400 uppercase tracking-widest">Important Medical
+                            Disclaimer</p>
+                        <p class="text-xs leading-relaxed text-gray-400 max-w-3xl mx-auto mb-2">
+                            Yucca Health connects patients with independent, board-certified physicians who may
+                            recommend compounded formulations prepared by FDA-registered 503B compounding pharmacies.
+                            Compounded preparations are not FDA-approved and have not undergone FDA review for safety or
+                            efficacy. These formulations are custom-formulated for individual patients and are not
+                            generic equivalents of any FDA-approved product.
+                        </p>
+                        <p class="text-xs leading-relaxed text-gray-400 max-w-3xl mx-auto">
+                            Treatment results vary significantly based on individual factors including medical history,
+                            lifestyle, adherence to the program, and other health conditions. Weight loss results shown
+                            on this site represent individual experiences and are not typical or guaranteed outcomes.
+                            Always consult your physician before starting any new treatment or weight loss program,
+                            especially if you are pregnant, nursing, taking other treatments, or have a medical
+                            condition.
+                        </p>
+                    </div>
+
+                    <!-- Advertising -->
+                    <div class="space-y-3">
+                        <p class="text-xs font-black text-gray-400 uppercase tracking-widest">Advertising Disclosure</p>
+                        <p class="text-xs leading-relaxed text-gray-400 max-w-3xl mx-auto">
+                            This website is operated by an independent authorized distributor of Yucca Health. We serve
+                            exclusively as a logistics bridge and distribution partner. We may receive compensation for
+                            services booked through this site. This site is NOT endorsed by Google, Facebook, or any
+                            social media platform. All trademarks are the property of their respective owners.
+                        </p>
+                    </div>
+
+                    <!-- Copyright -->
+                    <div class="pt-6 space-y-2">
+                        <p class="text-xs text-gray-400 tracking-widest uppercase">
+                            © 2026 Yucca Global Distribution. All Rights Reserved.
+                        </p>
+                        <p class="text-xs text-gray-400 leading-relaxed italic max-w-2xl mx-auto">
+                            Yucca Global Distribution is an authorized independent distributor. We are not the
+                            manufacturer.
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL SYSTEM -->
+    <div id="legalModal" class="fixed inset-0 z-[100] hidden overflow-y-auto">
+        <div class="flex items-center justify-center min-h-screen px-4">
+            <div onclick="closeModal()" class="fixed inset-0 bg-gray-900/90 backdrop-blur-sm"></div>
+
+            <div class="relative inline-block bg-white rounded-2xl shadow-2xl sm:max-w-3xl">
+                <button onclick="closeModal()" class="absolute top-4 right-4">
+                    <span class="material-icons-outlined">close</span>
+                </button>
+
+                <div id="modalContent" class="px-6 py-8 max-h-[80vh] overflow-y-auto"></div>
+
+                <div class="bg-gray-50 px-6 py-4 flex justify-end border-t">
+                    <button onclick="closeModal()" class="bg-gray-900 text-white px-6 py-2 rounded-full">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const modalData = {
+            privacy: `
+                <h2 class="text-2xl font-bold font-display text-gray-900 mb-6 underline decoration-primary decoration-4 underline-offset-4">Privacy Policy</h2>
+                <p class="mb-4">This Privacy Policy describes how your personal information is collected, used, and shared when you visit or make a purchase from our site.</p>
+                
+                <h3 class="text-lg font-bold mt-6 mb-2">PERSONAL INFORMATION WE COLLECT</h3>
+                <p>When you visit the Site, we automatically collect certain information about your device, including information about your web browser, IP address, time zone, and some of the cookies that are installed on your device.</p>
+                
+                <h3 class="text-lg font-bold mt-6 mb-2">HOW DO WE USE YOUR PERSONAL INFORMATION?</h3>
+                <p>We use the Order Information that we collect generally to fulfill any orders placed through the Site (including processing your payment information, arranging for shipping, and providing you with invoices and/or order confirmations).</p>
+                
+                <h3 class="text-lg font-bold mt-6 mb-2">DATA PROTECTION</h3>
+                <p>We use industry-standard encryption to protect your data during transmission and storage. Your medical information is handled with extreme care and is only shared with licensed physicians and registered pharmacies involved in your care.</p>
+                
+                <h3 class="text-lg font-bold mt-6 mb-2">SHARING YOUR PERSONAL INFORMATION</h3>
+                <p>We share your Personal Information with third parties to help us use your Personal Information, as described above. For example, we use Google Analytics to help us understand how our customers use the Site.</p>
+            `,
+            terms: `
+                <h2 class="text-2xl font-bold font-display text-gray-900 mb-6 underline decoration-primary decoration-4 underline-offset-4">Terms of Service</h2>
+                <p>By using Yucca Health services, you agree to these terms and conditions. Our telehealth platform connects you with licensed medical providers who determine eligibility for metabolic support programs.</p>
+                
+                <h3 class="text-lg font-bold mt-6 mb-2">MEDICAL PROCESS</h3>
+                <p>All treatment plans are issued at the sole discretion of a licensed healthcare provider after a thorough review of your medical history and current health status. Submission of an intake form does not guarantee a clinical plan.</p>
+                
+                <h3 class="text-lg font-bold mt-6 mb-2">REFUND & CANCELLATION</h3>
+                <p>Your satisfaction is our priority. If you are not satisfied with your treatment, please contact our support team. Subscriptions can be canceled at any time, but refunds for already shipped orders are not possible due to health regulations.</p>
+                
+                <h3 class="text-lg font-bold mt-6 mb-2">SHIPPING POLICIES</h3>
+                <p>Orders are shipped directly from our partner 503B compounding pharmacies. Delivery typically takes 3-5 business days after medical approval and processing. Temperature-controlled packaging is used where required.</p>
+            `,
+            contact: `
+                <h2 class="text-2xl font-bold font-display text-gray-900 mb-6 underline decoration-primary decoration-4 underline-offset-4">Contact Us</h2>
+                <p>Need help with your treatment or have questions about your order? Our medical support team is ready to assist you.</p>
+                
+                <div class="bg-gray-50 p-6 rounded-xl border border-gray-100 mt-6">
+                    <p class="mb-4 flex items-center"><span class="material-icons-outlined text-primary mr-3">email</span> <strong>Medical Support:</strong> support@yuccahealth.com</p>
+                    <p class="mb-4 flex items-center"><span class="material-icons-outlined text-primary mr-3">phone</span> <strong>Patient Hotline:</strong> 1-800-YUCCA-HEALTH</p>
+                    <p class="mb-0 flex items-center"><span class="material-icons-outlined text-primary mr-3">schedule</span> <strong>Hours:</strong> Mon-Fri 8AM-8PM EST</p>
+                </div>
+                
+                <h3 class="text-lg font-bold mt-8 mb-4">Mailing Address</h3>
+                <p class="text-gray-600">Yucca Health Distribution<br>1444 S. Entertainment Ave.<br>Suite 410 Boise, ID 83709, USA</p>
+                
+                <p class="mt-8 text-sm text-gray-500 italic">For current patients, please include your Patient ID in the subject line for faster medical response.</p>
+            `
+        };
+
+        function openModal(type) {
+            const modal = document.getElementById('legalModal');
+            const content = document.getElementById('modalContent');
+            content.innerHTML = modalData[type];
+            modal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            const modal = document.getElementById('legalModal');
+            modal.classList.add('hidden');
+            document.body.style.overflow = 'auto';
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape') closeModal();
+        });
+    </script>
+
+</body>
+
+</html>
